@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+header{
+    background-color: blue;
+    color: white;
+    padding-bottom: 5px;
+    display: flex;
+
+    
+}
+
+header h1{
+    
+    font-size: 50px;
+    text-align: left;
+    text-align: left;
+    padding: 100px;
+}
+
+h2{
+    
+    margin-top: 50px;
+    padding-bottom: 30px;
+    color: blue;
+}
+
+div{
+    display: flex;
+    text-align: left;
+    justify-content: center;
+    
+}
+
+.filhos{
+  display:inline-block;
+  width: ;
+  border-color: blue;
+  border-radius: 5%;
+  border-style: outset;
+  border-width: 5px;
+  width:1000px;
+  height: 1000px;
+  padding: 35px;
+
+}
+
+.filhos h3{
+    color: blue;
+    
+}
+
+.compartilhamento{
+    text-align: center;
+}
+
+p{
+    padding-top: 25px;
+    padding-bottom: 25px;
+    font-size: 30px;
+
+    }
+
+h3{
+    font-size: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+
+
+.senai {
+    width: 200px;
+}
